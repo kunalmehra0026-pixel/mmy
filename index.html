@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Belated Birthday Mom ❤️</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+      min-height: 100vh;
+      overflow-x: hidden;
+      text-align: center;
+      color: #4a2c2a;
+    }
+
+    /* Floating hearts */
+    .heart {
+      position: fixed;
+      bottom: -10px;
+      font-size: 24px;
+      animation: floatUp 8s linear infinite;
+      opacity: 0.8;
+    }
+
+    @keyframes floatUp {
+      0% {
+        transform: translateY(0) scale(1);
+        opacity: 0;
+      }
+      10% {
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(-110vh) scale(1.6);
+        opacity: 0;
+      }
+    }
+
+    h1 {
+      font-family: 'Great Vibes', cursive;
+      font-size: 3.5rem;
+      margin-top: 30px;
+      color: #7a1f3d;
+    }
+
+    h2 {
+      margin-top: 10px;
+      font-weight: 400;
+    }
+
+    .container {
+      margin-top: 40px;
+      padding: 20px;
+    }
+
+    /* Photo frame */
+    .photo-frame {
+      width: 260px;
+      height: 340px;
+      margin: 30px auto;
+      padding: 12px;
+      background: linear-gradient(135deg, #fff, #f7c1cc);
+      border-radius: 25px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+    }
+
+    .photo-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 18px;
+    }
+
+    .message {
+      max-width: 700px;
+      margin: 30px auto;
+      font-size: 1.1rem;
+      line-height: 1.8;
+      background: rgba(255, 255, 255, 0.7);
+      padding: 25px;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+
+    .signature {
+      margin-top: 20px;
+      font-weight: 600;
+      color: #7a1f3d;
+    }
+
+    footer {
+      margin: 30px 0;
+      font-size: 0.9rem;
+      opacity: 0.8;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Happy Belated Birthday</h1>
+  <h2>Mom ❤️</h2>
+
+  <div class="container">
+
+    <!-- PHOTO FRAME -->
+    <div class="photo-frame">
+      <img src="kavita.jpg" alt="My Beautiful Mom">
+    </div>
+
+    <!-- MESSAGE -->
+    <div class="message">
+      Dear Mom,<br><br>
+      Happy Belated Birthday 💐  
+      I may be late, but my love for you is always right on time.  
+      You are my strength, my comfort, my biggest blessing, and the reason I believe in unconditional love.  
+      Everything good in me exists because of you.  
+      <br><br>
+      Thank you for every sacrifice, every prayer, every smile, and every moment you’ve spent putting me first.  
+      I hope this year brings you happiness, good health, and everything your heart deserves.
+      <br><br>
+      I love you more than words can ever express ❤️
+      <div class="signature">— Your Loving Child</div>
+    </div>
+
+  </div>
+
+  <footer>
+    Made with endless love 💖
+  </footer>
+
+  <!-- Floating hearts script -->
+  <script>
+    const emojis = ["❤️","💖","💐","🌸","✨","💕"];
+
+    function createHeart() {
+      const heart = document.createElement("div");
+      heart.classList.add("heart");
+      heart.innerText = emojis[Math.floor(Math.random() * emojis.length)];
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.fontSize = (20 + Math.random() * 25) + "px";
+      heart.style.animationDuration = (6 + Math.random() * 6) + "s";
+
+      document.body.appendChild(heart);
+
+      setTimeout(() => {
+        heart.remove();
+      }, 12000);
+    }
+
+    setInterval(createHeart, 400);
+  </script>
+
+</body>
+</html>
